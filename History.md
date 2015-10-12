@@ -1,4 +1,9 @@
 FreeBSD 한국어 문서 프로젝트의 흐름입니다.
+별로 중요한 사항은 아니지만, 날짜는 UTC가 아닌 KST를 기준으로 삼았습니다.
+
+* 2015-09-29 misc/freebsd-doc-kr 포트가 추가되었습니다:
+
+    https://svnweb.freebsd.org/ports/head/misc/freebsd-doc-ko/
 
 * 2015-08-25 공식 번역 시스템이 PO/Gettext 기반으로 개편되었습니다:
 
