@@ -22,3 +22,5 @@ FreeBSD 문서 번역에 기여하고 싶어하는 자원봉사자 분들이 처
 article 중에서는 contributing을 우선적으로 번역하고자 합니다.
 
 ## Handbook과 FAQ의 번역
+
+## Wikipedia의 FreeBSD 항목 관리
