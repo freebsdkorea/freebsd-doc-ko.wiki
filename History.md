@@ -5,7 +5,7 @@ FreeBSD 한국어 문서 프로젝트의 흐름입니다.
 
     https://svnweb.freebsd.org/doc?view=revision&revision=48033
 
-* 2015-09-29 misc/freebsd-doc-kr 포트가 추가되었습니다:
+* 2015-09-29 misc/freebsd-doc-ko 포트가 추가되었습니다:
 
     https://svnweb.freebsd.org/ports/head/misc/freebsd-doc-ko/
 
